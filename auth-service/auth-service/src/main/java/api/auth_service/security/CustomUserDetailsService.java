@@ -3,11 +3,9 @@ package api.auth_service.security;
 
 import api.auth_service.entity.User;
 import api.auth_service.repository.UserRepository;
-
 import org.springframework.security.core.userdetails.UserDetails;
 import org.springframework.security.core.userdetails.UserDetailsService;
 import org.springframework.security.core.userdetails.UsernameNotFoundException;
-
 import org.springframework.stereotype.Service;
 
 @Service

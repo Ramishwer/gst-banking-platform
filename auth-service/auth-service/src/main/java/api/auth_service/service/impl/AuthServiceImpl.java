@@ -56,8 +56,7 @@ public class AuthServiceImpl implements AuthService {
     @Transactional(readOnly = true)
     public AuthResponse login(LoginRequest request) {
 
-        User user = userRepository.findByUsername(request.username())
-                .orElseThrow(() -> new InvalidCredentialsException("Invalid username or password"));
+        User user = userRepository.findByUsername(request.username()).orElseThrow(() -> new InvalidCredentialsException("Invalid username or password"));
 
         if (!Boolean.TRUE.equals(user.getActive())) {
             throw new InvalidCredentialsException("Account is not active");
