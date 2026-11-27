@@ -30,4 +30,8 @@ public class AuthController {
         AuthResponse response = authService.login(request);
         return ResponseEntity.ok(response);
     }
+    @GetMapping("/api/test")
+    public String test() {
+        return "Auth Service is running successfully!";
+    }
 }
